@@ -1,35 +1,74 @@
-﻿# Diwali Sales Data Analysis
+# \# Diwali Sales Data Analysis
 
+# 
 
+# This project analyzes Diwali sales data using Python.
 
-This project analyzes Diwali sales data using Python.
+# 
 
+# \## Technologies Used
 
+# \- Python
 
-## Technologies Used
+# \- Pandas
 
-- Python
+# \- NumPy
 
-- Pandas
+# \- Matplotlib
 
-- NumPy
+# \- Seaborn
 
-- Matplotlib
+# 
 
-- Seaborn
+# \## Project Architecture
 
+# 
 
+# ```mermaid
 
-## Project Files
+# flowchart TD
 
-- Diwali_Sales_Analysis.ipynb
+# &#x20;   A\[Diwali Sales Dataset] --> B\[Load Data using Pandas]
 
-- Diwali Sales Data.csv
+# &#x20;   B --> C\[Clean Data]
 
+# &#x20;   C --> D\[Analyze Sales Data]
 
+# &#x20;   D --> E\[Create Charts and Graphs]
 
-## Author
+# &#x20;   E --> F\[Final Insights]
 
-Tejus Diwakar
+# ```
 
+# 
+
+# \## Project Workflow
+
+# 
+
+# 1\. Load the sales dataset using Pandas.
+
+# 2\. Check and clean the data.
+
+# 3\. Analyze customer details and purchasing patterns.
+
+# 4\. Compare sales across different categories.
+
+# 5\. Create charts and graphs.
+
+# 6\. Understand the final results.
+
+# 
+
+# \## Project Files
+
+# \- `Diwali\_Sales\_Analysis.ipynb`
+
+# \- `Diwali Sales Data.csv`
+
+# 
+
+# \## Author
+
+# Tejus Diwakar
 
