@@ -1,4 +1,35 @@
-# Python_Diwali_Sales_Analysis
-Python project for beginners- Analyze Diwali sales data to improve customer experience and sales
+﻿# Diwali Sales Data Analysis
 
-## Watch complete tutorial video: https://www.youtube.com/watch?v=KgCgpCIOkIs
+
+
+This project analyzes Diwali sales data using Python.
+
+
+
+## Technologies Used
+
+- Python
+
+- Pandas
+
+- NumPy
+
+- Matplotlib
+
+- Seaborn
+
+
+
+## Project Files
+
+- Diwali_Sales_Analysis.ipynb
+
+- Diwali Sales Data.csv
+
+
+
+## Author
+
+Tejus Diwakar
+
+
